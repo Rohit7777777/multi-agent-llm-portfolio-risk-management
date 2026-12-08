@@ -1,6 +1,6 @@
 # IMPLEMENTATION_PLAN — Multi-Agent LLM System for Real-Time Portfolio Risk Management with Causal Inference
 
-FSE 570 Capstone · Dabola, Puri, Tanikella, Anumula
+FSE 570 Capstone team project
 
 > **Status:** v3 — architecture approved; v2 added the seven review requirements (§F); v3 adds the
 > **zero-cost / local-only restrictions (§G), which override anything else in this plan.**

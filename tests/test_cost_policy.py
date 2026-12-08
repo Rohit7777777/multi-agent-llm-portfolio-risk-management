@@ -45,9 +45,9 @@ def test_env_example_has_no_paid_keys():
     assert "localhost" in text or "127.0.0.1" in text
 
 
-# The one remote approved in COST_POLICY.md §3 (private team repository, authorised 2026-11-06). Any other remote
+# The one remote approved in COST_POLICY.md §3 (current private repository). Any other remote
 # fails this test until the policy names it.
-APPROVED_REPO = "k3vnos/multi-agent-llm-portfolio-risk-management-fse570"
+APPROVED_REPO = "Rohit7777777/multi-agent-llm-portfolio-risk-management"
 _REMOTE_URL = re.compile(r"^(?:https://(?:[^@/]+@)?github\.com/|git@github\.com:|ssh://git@github\.com/)"
                          r"(?P<repo>[^/]+/[^/]+?)(?:\.git)?/?$")
 

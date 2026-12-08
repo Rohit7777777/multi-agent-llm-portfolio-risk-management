@@ -1,6 +1,9 @@
 # Multi-Agent LLM System for Real-Time Portfolio Risk Management with Causal Inference
 
-**FSE 570 Data Science Capstone** · Team: Dabola, Puri, Tanikella, Anumula
+**FSE 570 Data Science Capstone** team project
+
+**Repository owner and maintainer:** @Rohit7777777
+
 **Application:** *Structural Instability Monitor*
 
 > **What this repository actually is.** The project title describes the original research vision. The implemented
@@ -196,8 +199,8 @@ Prerequisites: macOS or Linux, Python 3.12 (or 3.11), Node.js 20+, Git. Optional
 Google Chrome (for the browser tests).
 
 ```bash
-git clone https://github.com/k3vnos/multi-agent-llm-portfolio-risk-management-fse570.git
-cd multi-agent-llm-portfolio-risk-management-fse570
+git clone https://github.com/Rohit7777777/multi-agent-llm-portfolio-risk-management.git
+cd multi-agent-llm-portfolio-risk-management
 
 make install            # .venv + all extras (core, news, agents, api, dashboard, dev)
 # or: make install-locked   # the exact versions that were tested (requirements-lock.txt)
