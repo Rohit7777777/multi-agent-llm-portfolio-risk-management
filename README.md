@@ -1,8 +1,8 @@
 # Multi-Agent LLM System for Real-Time Portfolio Risk Management with Causal Inference
 
-**FSE 570 Data Science Capstone** team project
+**FSE 570 Data Science Capstone**
 
-**Repository owner and maintainer:** @Rohit7777777
+**Repository owner and sole maintainer:** @Rohit7777777
 
 **Application:** *Structural Instability Monitor*
 
